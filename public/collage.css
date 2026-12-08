@@ -229,7 +229,12 @@
   position: relative;
   overflow: hidden;
   background:
-    linear-gradient(90deg, rgb(246 243 231 / 96%), rgb(246 243 231 / 78%) 55%, rgb(246 243 231 / 32%)),
+    linear-gradient(
+      90deg,
+      rgb(246 243 231 / 96%),
+      rgb(246 243 231 / 78%) 55%,
+      rgb(246 243 231 / 32%)
+    ),
     url("images/bea68264f92f6531316f4417442660f1.jpg") center 55% / cover;
 }
 

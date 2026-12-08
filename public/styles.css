@@ -1423,8 +1423,7 @@ legend {
       rgb(22 45 34 / 55%) 47%,
       rgb(22 45 34 / 12%) 100%
     ),
-    url("images/a7011c6020f9b86f989c549be614625e.jpg")
-      center / cover no-repeat;
+    url("images/a7011c6020f9b86f989c549be614625e.jpg") center / cover no-repeat;
 }
 /* stylelint-disable-next-line no-duplicate-selectors -- intentional design override */
 .ande-hero-art::before,
