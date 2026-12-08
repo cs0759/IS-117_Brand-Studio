@@ -1,0 +1,321 @@
+/* ånde — postmodern photographic collage, issue #7 */
+:root {
+  --color-paper: #f2eee5;
+  --color-soft: #dce4d5;
+  --color-accent: #d4dc9c;
+}
+
+.ande-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  align-items: center;
+  min-height: 580px;
+  gap: clamp(1rem, 3vw, 3rem);
+  padding: clamp(2rem, 5vw, 5rem) max(3rem, calc((100vw - 1440px) / 2));
+  background: #dfe7d9;
+  color: #233a2d;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.ande-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(90deg, rgb(250 248 238 / 70%), transparent 80%),
+    repeating-linear-gradient(
+      0deg,
+      transparent 0,
+      transparent 31px,
+      rgb(63 89 70 / 6%) 32px
+    );
+  pointer-events: none;
+}
+
+.ande-hero-copy.wrap {
+  width: auto;
+  max-width: 590px;
+  margin: 0;
+  padding: 0;
+  z-index: 2;
+  position: relative;
+}
+
+.ande-hero-copy h1 {
+  font-size: clamp(3.1rem, 5.8vw, 6.1rem);
+  font-weight: 600;
+  letter-spacing: -0.07em;
+  line-height: 0.98;
+  margin-block: 1.1rem;
+}
+
+.ande-hero-copy p:not(.eyebrow) {
+  color: #364d3e;
+  margin-bottom: 1.4rem;
+}
+
+.ande-hero-copy .eyebrow {
+  font-size: 0.73rem;
+  letter-spacing: 0.12em;
+}
+
+.ande-hero-copy .button {
+  background: #294431;
+  border-color: #294431;
+  color: #fbf8f0;
+}
+
+.ande-hero-copy .button:hover {
+  background: #47664d;
+  border-color: #47664d;
+  color: #fff;
+}
+
+.ande-hero-art {
+  position: relative;
+  inset: auto;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: clamp(390px, 43vw, 590px);
+  background: none;
+  overflow: visible;
+}
+
+.ande-hero-art::before,
+.ande-hero-art::after {
+  display: none;
+}
+
+.ande-collage-image {
+  position: absolute;
+  padding: 8px 8px 24px;
+  margin: 0;
+  border: 1px solid rgb(39 57 41 / 15%);
+  background: #f9f6ed;
+  box-shadow: 8px 12px 24px rgb(26 46 31 / 20%);
+  transition: transform 220ms ease;
+}
+
+.ande-collage-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ande-collage-image::after {
+  content: "";
+  position: absolute;
+  top: -9px;
+  left: 36%;
+  width: 28%;
+  height: 24px;
+  background: rgb(225 213 178 / 75%);
+  transform: rotate(-6deg);
+}
+
+.collage-image-main {
+  top: 7%;
+  left: 20%;
+  width: 62%;
+  height: 82%;
+  transform: rotate(3deg);
+  z-index: 1;
+}
+
+.collage-image-main img {
+  object-position: center 38%;
+}
+
+.collage-image-top {
+  top: 0;
+  left: 0;
+  width: 36%;
+  height: 48%;
+  transform: rotate(-9deg);
+  z-index: 2;
+}
+
+.collage-image-top img {
+  object-position: center 32%;
+}
+
+.collage-image-bottom {
+  right: 0;
+  bottom: 0;
+  width: 47%;
+  height: 46%;
+  transform: rotate(8deg);
+  z-index: 3;
+}
+
+.collage-image-bottom img {
+  object-position: center;
+}
+
+.ande-collage-sticker {
+  position: absolute;
+  top: 9%;
+  right: 1%;
+  z-index: 4;
+  width: 80px;
+  height: 80px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  transform: rotate(13deg);
+  background: #e4e6a9;
+  border: 1px solid #667851;
+  color: #2c4733;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-align: center;
+}
+
+.ande-collage-caption {
+  position: absolute;
+  left: 3%;
+  bottom: 2%;
+  z-index: 4;
+  color: #344a39;
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  letter-spacing: 0.06em;
+  transform: rotate(-5deg);
+  background: #f8f3e6;
+  padding: 0.55rem 0.8rem;
+}
+
+.ande-mist {
+  display: none;
+}
+
+.product-section {
+  position: relative;
+  gap: clamp(2rem, 5vw, 6rem);
+}
+
+.product-section::before {
+  content: "001 / ånde field notes";
+  position: absolute;
+  top: 0.7rem;
+  right: 0;
+  color: #6d806c;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+}
+
+.ande-photo-stack {
+  box-shadow: 12px 13px 0 #d7dfcd;
+  transform: rotate(-1deg);
+}
+
+.ande-photo-detail img {
+  transform: none;
+  filter: none;
+  object-position: center;
+}
+
+.starter-next {
+  background: #e3e8bf;
+}
+
+.journey-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgb(246 243 231 / 96%), rgb(246 243 231 / 78%) 55%, rgb(246 243 231 / 32%)),
+    url("images/bea68264f92f6531316f4417442660f1.jpg") center 55% / cover;
+}
+
+.journey-hero .wrap {
+  position: relative;
+  z-index: 1;
+}
+
+.journey-step:nth-child(1) .journey-photo {
+  transform: rotate(-1deg);
+}
+
+.journey-step:nth-child(2) .journey-photo {
+  transform: rotate(1deg);
+}
+
+.journey-step:nth-child(3) .journey-photo {
+  transform: rotate(-1.5deg);
+}
+
+.journey-photo {
+  border: 8px solid #f7f4e9;
+  box-shadow: 6px 8px 0 #d8dfcf;
+}
+
+@media (width <= 1050px) {
+  .ande-hero {
+    padding-inline: 3rem;
+    min-height: 510px;
+  }
+
+  .ande-hero-art {
+    height: 450px;
+  }
+}
+
+@media (width <= 760px) {
+  .ande-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.5rem;
+    padding: 2.3rem 1.5rem 1.5rem;
+    min-height: 0;
+  }
+
+  .ande-hero-copy.wrap {
+    width: 100%;
+    max-width: none;
+  }
+
+  .ande-hero-copy h1 {
+    font-size: clamp(2.8rem, 10vw, 4.8rem);
+  }
+
+  .ande-hero-art {
+    height: clamp(300px, 75vw, 490px);
+    max-width: 570px;
+    margin-inline: auto;
+  }
+
+  .ande-collage-sticker {
+    width: 60px;
+    height: 60px;
+    font-size: 0.5rem;
+  }
+
+  .product-section::before {
+    display: none;
+  }
+}
+
+@media (width <= 420px) {
+  .ande-hero {
+    padding-inline: 1rem;
+  }
+
+  .ande-collage-image {
+    padding: 5px 5px 16px;
+  }
+
+  .ande-collage-caption {
+    font-size: 0.53rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ande-collage-image {
+    transition: none;
+  }
+}
