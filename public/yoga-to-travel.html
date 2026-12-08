@@ -9,11 +9,11 @@
     />
     <title>Yoga to Travel — ånde</title>
     <link rel="icon" href="data:," />
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="collage.css" />
+    <link rel="stylesheet" href="styles.css?v=6" />
+    <link rel="stylesheet" href="collage.css?v=7" />
     <style>
       .journey-hero {
-        padding-block: clamp(4rem, 9vw, 9rem);
+        padding-block: 1.25rem;
         background: linear-gradient(
           125deg,
           var(--color-soft),
@@ -23,39 +23,43 @@
       }
       .journey-hero h1 {
         max-width: 950px;
-        margin: 1.5rem 0 2rem;
+        margin: 0.35rem 0 0.5rem;
+        font-size: clamp(2rem, 3.5vw, 3rem);
+        letter-spacing: -0.035em;
       }
       .journey-hero .hero-summary {
         max-width: 620px;
       }
       .journey-steps {
-        padding-block: 5rem;
+        padding-block: 1.25rem 2rem;
+        max-width: 1000px;
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 1.5rem;
       }
       .journey-step {
         border-top: 1px solid var(--color-ink);
-        padding-top: 1.3rem;
+        padding-top: 0.65rem;
       }
       .journey-photo {
         width: 100%;
-        aspect-ratio: 4/5;
+        aspect-ratio: 4 / 3;
         object-fit: cover;
         display: block;
-        margin: 0 0 1.3rem;
+        margin: 0 0 0.65rem;
+        height: clamp(150px, 22vh, 220px);
         background: var(--color-soft);
       }
       .journey-step:nth-child(2) .journey-photo {
-        aspect-ratio: 4/5;
+        aspect-ratio: 4 / 3;
         object-position: center 45%;
       }
       .journey-step:nth-child(3) .journey-photo {
         object-position: center 55%;
       }
       .journey-step h2 {
-        font-size: clamp(1.8rem, 2.6vw, 2.8rem);
-        margin: 1.2rem 0;
+        font-size: clamp(1.35rem, 2vw, 1.8rem);
+        margin: 0.4rem 0;
       }
       .journey-step p {
         max-width: 350px;
@@ -110,13 +114,13 @@
         max-width: 650px;
         margin-bottom: 1.5rem;
       }
-      @media (max-width: 760px) {
+      @media (width <= 760px) {
         .journey-steps {
           grid-template-columns: 1fr;
           gap: 2.5rem;
         }
         .journey-hero {
-          padding-block: 4rem;
+          padding-block: 1.25rem;
         }
       }
     </style>
@@ -148,7 +152,7 @@
       <section class="journey-hero">
         <div class="wrap">
           <p class="eyebrow">ånde / a free little guide</p>
-          <h1>From the mat<br />to the map.</h1>
+          <h1>From the mat to the map.</h1>
           <p class="hero-summary">
             A little yoga, a little sunshine, and nowhere you need to be. Three
             simple outfit ideas for the days that start slowly and take you
@@ -194,8 +198,8 @@
         <article class="journey-step">
           <img
             class="journey-photo"
-            src="images/d7ebe25452a9f5eacab4d1b605935792.jpg"
-            alt="Yoga practice overlooking dramatic alpine mountains"
+            src="images/f24d9dd71bef41d027b3e3e0f3418491.jpg"
+            alt="A wooden picnic table overlooking sunlit alpine mountains"
             loading="lazy"
             width="720"
             height="900"
