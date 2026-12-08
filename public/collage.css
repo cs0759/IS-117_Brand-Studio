@@ -387,3 +387,45 @@
     gap: 1rem;
   }
 }
+
+.hero-extra-right {
+  position: absolute;
+  top: 26%;
+  right: -5%;
+  width: 21%;
+  display: grid;
+  gap: 0.4rem;
+  z-index: 2;
+  transform: rotate(5deg);
+}
+
+.hero-extra-copy {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1.4rem;
+  align-items: center;
+}
+
+.hero-extra-right img,
+.hero-extra-copy img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 5px solid #f9f6ed;
+  box-shadow: 3px 5px 10px rgb(26 46 31 / 18%);
+}
+
+.hero-extra-copy img {
+  width: min(28%, 135px);
+  transform: rotate(-5deg);
+}
+
+.hero-extra-copy img:nth-child(even) {
+  transform: rotate(5deg);
+}
+
+@media (width <= 760px) {
+  .hero-extra-right {
+    right: 0;
+  }
+}
