@@ -339,7 +339,7 @@
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0;
-  max-width: 700px;
+  max-width: 1040px;
   margin-inline: auto;
   padding: 0.75rem 1rem 1rem;
   background: #dce4d5;
@@ -357,7 +357,7 @@
 .fieldnotes-photo img {
   display: block;
   width: 100%;
-  height: clamp(95px, 12vw, 140px);
+  height: clamp(130px, 17vw, 220px);
   object-fit: cover;
 }
 
