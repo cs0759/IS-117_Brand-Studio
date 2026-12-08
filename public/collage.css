@@ -243,6 +243,11 @@
   z-index: 1;
 }
 
+.journey-photo {
+  border: 8px solid #f7f4e9;
+  box-shadow: 6px 8px 0 #d8dfcf;
+}
+
 .journey-step:nth-child(1) .journey-photo {
   transform: rotate(-1deg);
 }
@@ -253,11 +258,6 @@
 
 .journey-step:nth-child(3) .journey-photo {
   transform: rotate(-1.5deg);
-}
-
-.journey-photo {
-  border: 8px solid #f7f4e9;
-  box-shadow: 6px 8px 0 #d8dfcf;
 }
 
 @media (width <= 1050px) {
