@@ -1,0 +1,25 @@
+name: Repair formatting
+on:
+  push:
+    paths:
+      - .github/workflows/format-repair.yml
+permissions:
+  contents: write
+jobs:
+  format:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npx stylelint 'public/**/*.css' --fix
+        continue-on-error: true
+      - run: npx prettier --write public/index.html public/yoga-to-travel.html public/styles.css public/collage.css
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public
+          git diff --cached --quiet || git commit -m 'Fix formatting and stylesheet lint'
+          git push
