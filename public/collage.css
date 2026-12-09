@@ -433,3 +433,28 @@
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
+
+/* Compact photo mosaic beside the homepage copy. */
+.ande-hero-copy.wrap {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 46%);
+}
+
+.hero-extra-copy {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.35rem;
+}
+
+.hero-extra-copy img {
+  aspect-ratio: 3 / 4;
+  border-width: 3px;
+}
+
+@media (width <= 760px) {
+  .ande-hero-copy.wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-extra-copy {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
